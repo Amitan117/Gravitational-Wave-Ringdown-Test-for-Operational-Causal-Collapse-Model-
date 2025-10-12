@@ -1,0 +1,4 @@
+# Tunable analysis parameters (edit as needed)
+kappa0: 1.0    # analysis/instrument factor (dimensionless)
+Cqnm: 1.0      # mode-dependent coefficient mapping Λ to ΔΓ
+confidence_level: 0.90   # one-sided UL CL
